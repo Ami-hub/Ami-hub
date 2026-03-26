@@ -13,4 +13,5 @@
 
 ### 📧 Connect
 * **Email:** [amicahalon@gmail.com](mailto:amicahalon@gmail.com)
-* *"Stay curious, keep coding!"* ✨
+
+*"Stay curious, keep coding!"* ✨
